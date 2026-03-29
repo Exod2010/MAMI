@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi mamá 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+#boton {
+    margin-top: 40vh;
+    font-size: 28px;
+    padding: 15px 35px;
+    background: white;
+    color: #ff4d6d;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#boton:hover {
+    transform: scale(1.1);
+}
+
+#carta {
+    display: none;
+    padding: 30px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.foto {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.foto img {
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.texto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.foto:hover img {
+    transform: scale(1.1);
+}
+
+.foto:hover .texto {
+    opacity: 1;
+}
+</style>
+
+</head>
+
+<body>
+
+<button id="boton">Toca aquí mamá 💝</button>
+
+<div id="carta">
+<h1>Feliz cumpleaños mamá 🎂💖</h1>
+
+<p>Gracias por todo lo que haces por mí, eres mi fuerza y mi ejemplo 💕</p>
+
+<div class="galeria">
+<div class="foto"><img src="foto1.png"><div class="texto">Tu fuerza me inspira cada día 💖</div></div>
+<div class="foto"><img src="foto2.png"><div class="texto">Siempre luchas por nosotros 💕</div></div>
+<div class="foto"><img src="foto3.png"><div class="texto">Nunca te rindes, eres increíble 💪</div></div>
+<div class="foto"><img src="foto4.png"><div class="texto">Eres mi orgullo mamá ❤️</div></div>
+</div>
+
+</div>
+
+<script>
+document.getElementById("boton").onclick = function() {
+    this.style.display = "none";
+    document.getElementById("carta").style.display = "block";
+};
+</script>
+
+</body>
+</html>
